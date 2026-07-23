@@ -25,7 +25,16 @@ public partial class MainWindow : Window
     private enum StatusState { Loading, Ready, Error }
 
     private GemmaService? _gemma;
-    private readonly CommandRouter _router = new(new IAction[] { new OpenAppAction(), new SearchFileAction() });
+    private readonly CommandRouter _router = new(new IAction[]
+{
+    new OpenAppAction(),
+    new SearchFileAction(),
+    new VolumeAction(),
+    new PowerAction(),
+    new BrightnessAction(),
+    new WifiAction(),
+    new WallpaperAction(),
+});
     private bool _isModelLoading = true;
     private bool _isSending;
 
