@@ -19,3 +19,7 @@ PublishOutput/
 
 # Cache
 .cache/
+
+# Final Application
+Final App/
+*.exe
