@@ -1,0 +1,21 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Publish
+PublishOutput/
+
+# AI Models
+*.gguf
+*.bin
+
+# Logs
+*.log
+
+# Cache
+.cache/

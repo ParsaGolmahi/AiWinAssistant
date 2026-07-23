@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\WinAssistant.Core\WinAssistant.Core.csproj" />
+    <ProjectReference Include="..\WinAssistant.Actions\WinAssistant.Actions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LLamaSharp" Version="0.27.0" />
+    <PackageReference Include="LLamaSharp.Backend.Cpu" Version="0.27.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+<ItemGroup>
+  <Content Include="Models\*.gguf">
+    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+  </Content>
+</ItemGroup>
+<PropertyGroup>
+  <!-- کنار UseWPF که از قبل هست -->
+  <UseWindowsForms>true</UseWindowsForms>
+</PropertyGroup>
+
+<ItemGroup>
+  <Resource Include="Assets\tray.ico" />
+</ItemGroup>
+</Project>
